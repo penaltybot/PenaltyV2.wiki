@@ -1,5 +1,3 @@
-# Procedimento de Recuperação de Desastre
-
 ## Requisitos
 - Acesso à [Google Drive](https://drive.google.com/drive/folders/1eFYJqF99yr7Bzvf1ULuui2_nP7jLhWPS) do Penalty
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
